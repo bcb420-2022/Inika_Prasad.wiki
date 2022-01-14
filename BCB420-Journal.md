@@ -39,11 +39,13 @@ Installing Rosetta improves performance for Docker according to the [Setup Guide
 I just tried restarting Docker and there are far more containers there than originally. Possible that it just takes a little longer than I expected. 
 There are 4 containers running, amongst which this seems to be the right one: 
 **intelligent roentgen** risserlin/bcb420-base-image:winter2022 _Port 8787_
+
 Comes with the warning `Image may have poor performance, or fail, if run via emulation`
 
 Clicking **opening in browser** gives same error message. Port is correct (8787) and container is running. 
 
-What else can I try?
+Next steps:
+Try making a notebook. Perhaps restarting the computer will help with performance. 
 
 
 ## Result
