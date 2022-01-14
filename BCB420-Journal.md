@@ -31,10 +31,16 @@ Cannot gain access to the file, may have to change system permissions. In the me
 * Create first notebook using Docker 
 Reached login page, but upon adding in username and password, the following error message appeared: 
 Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
-Troubleshooting
+
+* Troubleshooting
 Installing Rosetta improves performance for Docker according to the [Setup Guide](https://docs.docker.com/desktop/mac/install/)
 ` softwareupdate --install-rosetta` in Terminal
+
 I just tried restarting Docker and there are far more containers there than originally. Possible that it just takes a little longer than I expected. 
+There are 4 containers running, amongst which this seems to be the right one: 
+**intelligent roentgen** risserlin/bcb420-base-image:winter2022 _Port 8787_
+Comes with the warning `Image may have poor performance, or fail, if run via emulation`
+Opening in browser gives same error message
 
 
 ## Result
