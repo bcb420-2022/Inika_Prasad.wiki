@@ -8,8 +8,8 @@ This includes
 1. Start course journal on your repo wiki. **Done**
 1. Add links to your wiki and repo to the main Student Wiki page (Links to an external site.) **Done**
 1. download and install docker (Links to an external site.) **Done**
-1. create a new image and container from the bcb420 Dockerfile
-1. Document your progress as a new entry in your journal
+1. create a new image and container from the bcb420 Dockerfile **Done, just the notebook has been a problem**
+1. Document your progress as a new entry in your journal **Done**
 
 ## Process 
 * I haven't used github in nearly 1.5 years, getting familiar takes time.
