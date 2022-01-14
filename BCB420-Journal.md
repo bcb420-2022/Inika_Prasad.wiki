@@ -29,9 +29,9 @@ Cannot gain access to the file, may have to change system permissions. In the me
   risserlin/bcb420-base-image:winter2022`
 
 * Create first notebook using Docker 
-
-Error message: 
+Reached login page, but upon adding in username and password, the following error message appeared: 
 Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
+Troubleshoothing. 
 
 
 
