@@ -10,3 +10,4 @@ Welcome to the home page for Inika Prasad's wiki for the course BCB420.
 * Keeping track of my progress and outlining next steps in BCB420
 * Store notes and learning materials for future use 
 
+My Journal: https://github.com/bcb420-2022/Inika_Prasad.wiki.git
