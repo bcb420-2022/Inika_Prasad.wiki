@@ -1,1 +1,1 @@
-How does this sidebar work?
+Testing sidebar
