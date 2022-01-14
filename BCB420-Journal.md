@@ -31,7 +31,7 @@ Cannot gain access to the file, may have to change system permissions. In the me
 * Create first notebook using Docker 
 Reached login page, but upon adding in username and password, the following error message appeared: 
 Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
-Troubleshoothing. 
+Troubleshooting
 
 
 
