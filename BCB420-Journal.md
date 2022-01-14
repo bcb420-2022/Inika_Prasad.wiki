@@ -32,11 +32,9 @@ Cannot gain access to the file, may have to change system permissions. In the me
 Reached login page, but upon adding in username and password, the following error message appeared: 
 Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
 Troubleshooting
-
+Installing Rosetta improves performance for Docker according to the [Setup Guide](https://docs.docker.com/desktop/mac/install/)
+` softwareupdate --install-rosetta` in Terminal
+I just tried restarting Docker and there are far more containers there than originally. Possible that it just takes a little longer than I expected. 
 
 
 ## Result
-Couldn't edit the Student Wiki because I had not accepted the invitation to the course, but it works now! 
-
-
-## Insights
