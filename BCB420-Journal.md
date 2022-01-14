@@ -22,7 +22,15 @@ This includes
 * Creating image and container from bcb420 Dockerfile. 
 Attempted following instructions on [R Basics Wiki](https://bcb420-2021.github.io/R_basics/r-install.html#macos-linux). 
 Error message `zsh: permission denied: /Users/inikaprasad/Desktop/BCB420`
+Cannot gain access to the file, may have to change system permissions. In the meantime, creating the image using the following code from [R Basics](https://bcb420-2021.github.io/R_basics/r-install.html#macos-linux)
 
+`docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022`
+
+*Create first notebook using Docker 
+Error message: 
+Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
 
 
 ## Result
