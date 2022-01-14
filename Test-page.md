@@ -1,0 +1,1 @@
+Trying to figure out where clicking on "new page" in my wiki leads to
