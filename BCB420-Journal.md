@@ -30,7 +30,7 @@ Cannot gain access to the file, may have to change system permissions. In the me
 
 * Create first notebook using Docker 
 Reached login page, but upon adding in username and password, the following error message appeared: 
-Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
+`Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)`
 
 * Troubleshooting
 Installing Rosetta improves performance for Docker according to the [Setup Guide](https://docs.docker.com/desktop/mac/install/)
