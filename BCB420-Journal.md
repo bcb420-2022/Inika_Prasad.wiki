@@ -40,7 +40,8 @@ I just tried restarting Docker and there are far more containers there than orig
 There are 4 containers running, amongst which this seems to be the right one: 
 **intelligent roentgen** risserlin/bcb420-base-image:winter2022 _Port 8787_
 Comes with the warning `Image may have poor performance, or fail, if run via emulation`
-Opening in browser gives same error message
+
+Opening in browser gives same error message. Port is correct (8787) and container is running. What else can I try?
 
 
 ## Result
