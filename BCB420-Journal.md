@@ -28,9 +28,11 @@ Cannot gain access to the file, may have to change system permissions. In the me
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2022`
 
-*Create first notebook using Docker 
+* Create first notebook using Docker 
+
 Error message: 
 Could not connect to the R Session on the RStudio Server. Unable to connect to service (1)
+
 
 
 ## Result
