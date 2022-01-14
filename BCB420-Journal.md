@@ -12,5 +12,5 @@ Complete task 1 for BCB420 due 2022/01/14:
 
 ## Result
 Couldn't edit the Student Wiki because I had not accepted the invitation to the course.
-Conclusions
-##Insights
+
+## Insights
