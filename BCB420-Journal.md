@@ -1,4 +1,24 @@
-# 2. Bioinfo Prep 
+# 3. R Basics 
+**Objective:** Use R with Docker and work through any gaps in my knowledge that come up using the tasks in the Modules. 
+**Time estimated:** 4 hours, started 11.00, 24 Jan 2022
+
+## 3.1 Introduction 
+* [Bioconductor Project](https://www.bioconductor.org/) for molecular biology data
+* Using Docker:
+What is Docker 
+Containers & why we like them 
+Image
+Docker Volume 
+Create notebook in Docker 
+Add commands to notebook and your observations (Time estimated 20 min)
+
+
+**Hello**
+_Hello_
+<s>Hello</s>
+
+
+# 2. Basic Course Prep 
 **Objective:** make notes for the Bioinfo Prep Bookdown to refer to later, and thus prep for the upcoming quiz.
 Sections to work through: Course Journal, Insights, Plagiarism & Academic Integrity, Data Backup, Network Etiquette, Technical Questions, Info Sources
 
@@ -80,7 +100,7 @@ Time taken: 5 minutes
 Time expected: 10 min, 22:56 on Jan 23, 2022
 Time taken = 10 min, completed 23:07 on Jan 23, 2022
 * Statistics questions: R mailing lists aren't quite the right place, although a well-asked and interesting response can get an answer. 
-* Usenet groups sci.stat.consult (applied statistics and consulting) and sci.stat.math (mathematical stat and probability).
+* Use net groups `sci.stat.consult` (applied statistics and consulting) and `sci.stat.math` (mathematical stat and probability).
 * Choosing the right mailing list: depends on content, type of query, and platform (like Mac-related bugs go to R-sig-Mac)
 * `help.search("keyword")` , `apropos("keyword")` , `RSiteSearch("keyword")`
 * An unexpected behaviour? Copy paste output from `sessionInfo()` and consider `Sys.getlocale()`
