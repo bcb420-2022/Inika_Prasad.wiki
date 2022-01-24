@@ -1,32 +1,91 @@
 # 2. Bioinfo Prep 
 **Objective:** make notes for the Bioinfo Prep Bookdown to refer to later, and thus prep for the upcoming quiz.
 Sections to work through: Course Journal, Insights, Plagiarism & Academic Integrity, Data Backup, Network Etiquette, Technical Questions, Info Sources
- 
-<div class="time-estimate">
-Time estimated: 2 h; taken XXX h; date started: 2022-01-23; date completed: 2022-MM-DD
-</div>
+
+Time estimated: 2 h, 2022-01-23
+Time taken: 
+
+**Tasks Remaining:**
+- Add category tag to insights page 
+- Plagiarism model references + footnote 
+- Data Backup Task 
 
 ## Progress
-1. Course Journal 
+### 1. Course Journal 
 * Made a template journal based on the [WikiText Template](https://bcb420-2022.github.io/General_course_prep/journal.html#wikitext-template), it is [0. Journal Template ](https://github.com/bcb420-2022/Inika_Prasad/wiki/BCB420-Journal#0-journal-template)
 
-
-2. Insights
+### 2. Insights
 * Link to a new insights! page as a subpage of user page on the Student Wiki
 * Create page in the correct namespace, not in the main space of the Wiki
-* Add caregory tag
+* Add category tag
 * Insights template can include: title, context, insight, date
 
-3. Plagiarism & Academic Integrity 
-* Time estimated: 20 minutes, started on 21:10, 2022-01-23
+### 3. Plagiarism & Academic Integrity 
+Time estimated: 20 minutes, started on 21:10, 2022-01-23
+Time elapsed: 40 min (20 minutes extra to read linked sources), ended on 22:40, 2022-01-23
 * Contextualize your attributions: inspired by, based on, according to, following, see also, etc. 
 * What's a "text tag" to organize citations? 
 * If you're citing code, add the citation in a comment 
 * Link to the original source, and the URL alone isn't enough 
 * Use StackOverflow! But link the post and author
-* Use APA Citation format: 
+* Use APA Citation format:
 * Falsifying code output is called "concoction" and BAD IDEA
- 
+* Creating a footnote is proving difficult. Are they self-updating? Or are we hard-coding numbers in superscript, creating a footnotes section, and calling them footnotes? I have spent 10 minutes on this. [1](google.com)
+* Use in-text citation and bibliography full citation
+* Model references: 
+> * a procedure in the methods section of a journal article, as you would cite it in a technical report;
+> * a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
+> * some contents from a classmate’s journal that you incoporate into your own journal.
+
+### 4. Data Backup Best Practice
+* Time estimated: 20 minutes, started 22:40, 2022-01-23
+Time taken: 12 minutes SO FAR. TASK STILL INCOMPLETE  
+* ...I've never backed up my computer hard drive
+* Mac OSX uses Time machine/capsule 
+* My reservations about backing up my computer: I have many things on my computer that I have access to on my Drive or Cloud, so it feels unnecessary to back them up in yet another place. Although having multiple backups is probably a good idea. 
+* Task: Decide on a backup strategy for your computer, Implement your strategy, Create a test file, Backup your computer, Delete your test file, Recreate the file from your last backup. (12 min remaining)
+
+### 5. Netiquette
+Time estimated: 20 min 
+Time taken: 5 min
+* Informative subject lines! Not "XYZ doesn't work" 
+* No thread hijacking, new question = new thread.
+* No screenshots
+* No need to address by name unless you're responding to something specific 
+* Share the resolution of your issue (what worked/didn't). It's nice and allows for archiving of the thread. 
+
+### 6. Technical Questions
+Time estimated: 20 min
+Time taken: 45 min
+
+6.1 [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html#idm562)
+By Eric Steven Raymond
+Time expected: 15 minutes, 23:18 on Jan 23, 2022 
+Time taken: 30 minutes, 23:48 on Jan 23, 2022 
+
+* RTFM: Read the F*** Manual 
+* STFW: Search the F*** Web
+
+6.2 [How to Create a Minimal Reproducible Example](https://stackoverflow.com/help/minimal-reproducible-example)
+
+Time expected: 10 min, 23:10 on Jan 23,2022
+Time taken: 5 minutes
+* Provide minimal code that is understandable, complete, and can reproduce the problem 
+* Use spaces, not tabs to create indentation (since tabs may not be correctly formatted on Stack Overflow 
+* Give wording of error message + which line produces it 
+* Eliminate other errors that aren't relevant 
+
+6.3 [How to ask good questions that prompt useful answers](https://www.r-project.org/posting-guide.html)
+
+Time expected: 10 min, 22:56 on Jan 23, 2022
+Time taken = 10 min, completed 23:07 on Jan 23, 2022
+* Statistics questions: R mailing lists aren't quite the right place, although a well-asked and interesting response can get an answer. 
+* Usenet groups sci.stat.consult (applied statistics and consulting) and sci.stat.math (mathematical stat and probability).
+* Choosing the right mailing list: depends on content, type of query, and platform (like Mac-related bugs go to R-sig-Mac)
+* `help.search("keyword")` , `apropos("keyword")` , `RSiteSearch("keyword")`
+* An unexpected behaviour? Copy paste output from `sessionInfo()` and consider `Sys.getlocale()`
+* Refer to [An Introduction to R](https://cran.r-project.org/doc/manuals/R-intro.pdf)if you need help
+* [An Introduction to R ](https://cran.r-project.org/doc/manuals/R-intro.pdf)
 
 
 # 1. Setup and Installing Docker
