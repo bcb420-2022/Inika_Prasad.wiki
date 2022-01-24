@@ -1,12 +1,16 @@
 # 2. Bioinfo Prep 
 **Objective:** make notes for the Bioinfo Prep Bookdown to refer to later, and thus prep for the upcoming quiz.
+Sections to work through: Course Journal, Insights, Plagiarism & Academic Integrity, Data Backup, Network Etiquette, Technical Questions, Info Sources
  
 <div class="time-estimate">
-**Time estimated:** 2 h; taken XXX h; date started: 2022-01-23; date completed: 2022-MM-DD
+Time estimated: 2 h; taken XXX h; date started: 2022-01-23; date completed: 2022-MM-DD
 </div>
 
-Progress
+## Progress
+1. Course Journal 
+* Made a template journal based on the WikiText template, it is 
 
+2. Insights
 
 # 1. Setup and Installing Docker
 Objective: Complete task 1 for BCB420 due 2022/01/14.
@@ -55,8 +59,26 @@ Comes with the warning `Image may have poor performance, or fail, if run via emu
 
 Clicking **opening in browser** gives same error message. Port is correct (8787) and container is running. 
 
-Next steps:
+## Next steps:
 Try making a notebook. Perhaps restarting the computer will help with performance. 
 
+# 0. Journal Template 
+**Objective:**
+<div class="time-estimate">
+Time estimated: 2 h; 
+taken XXX h; 
+date started: 2022-MM-DD; date completed: 2022-MM-DD
+</div>
 
-## Result
+## Progress 
+Task 1: 
+
+Task 2:
+
+## Conclusion & Outlook
+* What I learned 
+
+Next steps: 
+
+## Footnotes & References 
+Material adapted from 
