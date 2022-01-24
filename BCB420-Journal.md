@@ -1,9 +1,20 @@
-1. Setup and Installing Docker
+# 2. Bioinfo Prep 
+**Objective:** make notes for the Bioinfo Prep Bookdown to refer to later, and thus prep for the upcoming quiz.
+ 
+<div class="time-estimate">
+**Time estimated:** 2 h; taken XXX h; date started: 2022-01-23; date completed: 2022-MM-DD
+</div>
+
+Progress
+
+
+# 1. Setup and Installing Docker
 Objective: Complete task 1 for BCB420 due 2022/01/14.
 
 Estimated duration: 3 hours
+Taken: 4 hours 
 
-Procedure 
+## Procedure 
 This includes 
 1. Start course journal on your repo wiki. **Done**
 1. Add links to your wiki and repo to the main Student Wiki page (Links to an external site.) **Done**
