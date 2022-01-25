@@ -1,4 +1,4 @@
-# Setting up Docker: part 2
+# 5. Setting up Docker: second try
 Tried logging in again: same errors as 1. Setup and Installing Docker
 Tried deleting and re-downloading containers: new error message appeared 
 `The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested`
