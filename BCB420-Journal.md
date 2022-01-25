@@ -8,6 +8,8 @@ Time taken XXX h
 Time estimated: 20 min, started 19:22, 24 Jan 2022 
 Time taken: 20 min, ended 19:45, 24 Jan 2022
 Material adapted from [Abstractions, A Bioinformatics Course, Boris Steipe](https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf)
+
+4.1.1 Abstractions Notes 
 * What is an abstraction: creating concepts which map to biological entities in a meaningful way, representable on a computer
 * Examples of abstractions: 
 > * representation of a mol property (sequence, 3D coordinates) 
@@ -30,12 +32,43 @@ Material adapted from [Abstractions, A Bioinformatics Course, Boris Steipe](http
 
 Ontology: a set of terms (nucleus, cell, muscle, dendritic cell, etc.) + relationships (has, is, part of, causing, etc.)
 
-10 min left 19:35
+4.1.2. Abstractions Task 
+Time estimated: 10 min, started 19:50, 24 Jan 2022 
+Time taken: 4 min, 19:54 
+
+TF affect other TF affect protein expression 
+PTM-altering proteins affect TF
+Actors: TF, other TF, proteins, PTM altering proteins
+An abstraction: Gene regulatory network: nodes = genes labels, edges = relationship (activating/repressing)
+Strength of relationship: thickness of line
+This abstraction misses other players that can affect the relationships
+Other abstractions: ontology. If you focus on a particular TF, then 
+
+4.2. Storing data 
+Time estimated: 40 min, 19:55 on 24 Jan 2022.
+
+4.2.1 Notes 
+Formats: text files, excel sheets (complex queries need programming, do not scale well, gene names changed to dates), R 
+
+`read.table()`, `readLines()`,`scan()`
+other packages to parse XML or JSON and import it 
+  
+Principles of supporting storage, maintenance, retrieval
+JSON formatted data 
+Relational data models as lists of data frames 
+Closest homologue of Mbp1 in MYSPE
+
+Note: Broken link on Task 2: linking to storing data for bioinformatics (https://bcb420-2022.github.io/Bioinfo_Basics/storing-data.html) 
+
+`rbind()`
+`nrow(mydataframe)`
+`mydataframe(, "attribute I wanna know about")`
+`sum(mydataframe[,"attribute I wanna know about"] == "wanted_value")`
+`save(mydataframe, file="mydata.Rda")`
+`rm(mydataframe)`
+`load("mydata.Rda")`
 
 
-
-
-Task 2:
 
 ## Conclusion & Outlook
 * What I learned 
