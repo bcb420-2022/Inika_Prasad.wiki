@@ -46,6 +46,7 @@ Other abstractions: ontology. If you focus on a particular TF, then
 
 ### 4.2. Storing data 
 Time estimated: 40 min, 19:55 on 24 Jan 2022.
+Time taken: 35 min for reading + notes, ___ min for task 
 
 **4.2.1 Notes**
 * Formats: text files, excel sheets (complex queries need programming, do not scale well, gene names changed to dates), R
@@ -66,13 +67,11 @@ Time estimated: 40 min, 19:55 on 24 Jan 2022.
 > * Use "drivers" to connect to mySQL, MariaDB, Neo4j, etc. Install extra software on your computer
 > * guaranteed integrity, multi-user support (aka concurrency), industry-level performance, easy to scale, ACID transactional guarantee.
 What's ACID? Atomicity, Consistency, Isolation, Durability 
+* Atomicity = all or nothing transactions 
+* Consistency = any transaction brings database from one valid state to another? (ELEPHANT)
+* Isolation: ensures concurrent execution results in same state as if they had been executed serially 
+* Durability: a committed transaction remained permanently committed.
 
-
-  
-Principles of supporting storage, maintenance, retrieval
-JSON formatted data 
-Relational data models as lists of data frames 
-Closest homologue of Mbp1 in MYSPE 
 
 
 
@@ -212,7 +211,7 @@ This includes
 1. Document your progress as a new entry in your journal **Done**
 
 ## Process 
-* I haven't used github in nearly 1.5 years, getting familiar takes time.
+* I haven't used GitHub in nearly 1.5 years, getting familiar takes time.
 * Accidentally forked the Student Wiki – delete it when you are certain you won't delete anything else accidentally.
 
 * Started course journal. URL contains Inika_Prasad so it seems to be in my userspace. 
