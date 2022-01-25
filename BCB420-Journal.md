@@ -1,3 +1,19 @@
+# Setting up Docker: part 2
+Tried logging in again: same errors as 1. Setup and Installing Docker
+Tried deleting and re-downloading containers: new error message appeared 
+`The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested`
+
+[This video by Execute Automation](https://www.youtube.com/watch?v=xm8UpvWKN7Q) explained it quite well.
+* Apple with M1 chip (my current Macbook) can only use containers with Arm64 architecture, and the image for this course is an amd64 build. 
+* RStudio also has problems running with the right architecture, according to Prof. Isserlin on the course discussion forum. 
+
+## Conclusion: use Rstudio on your laptop directly 
+and just check that your notebook knits intermittently with the command:
+
+`docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2022-arm64 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename`
+
+Next steps: Actually try out this command. 
+
 # 4. Bioinfo Basics
 **Objective:** 
 Time estimated: 
