@@ -6,6 +6,7 @@ Time taken XXX h
 ## Progress 
 4.1 Abstractions 
 Time estimated: 20 min, started 19:22, 24 Jan 2022 
+Time taken: 20 min, ended 19:45, 24 Jan 2022
 Material adapted from [Abstractions, A Bioinformatics Course, Boris Steipe](https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf)
 * What is an abstraction: creating concepts which map to biological entities in a meaningful way, representable on a computer
 * Examples of abstractions: 
@@ -18,10 +19,19 @@ Material adapted from [Abstractions, A Bioinformatics Course, Boris Steipe](http
 > * ambiguous abstraction 
 > * non-unique abstraction 
 > * abstraction not stable over time
-* Numerically controlled vocabularies 
-* Synonym constrained vocabularies 
 
-10 min left
+* To structure an abstraction: define labels & structure relationships 
+* Labels: must be unique to the object they describe BUT everyday language doesn't really do that. Two approaches arise for controlled vocabularies.
+1. Numerically controlled vocabularies 
+> * number uniquely represents the thing (atomic number for Hydrogen = 1)
+> * unique, abstract, and essentially arbitrary labels are called identifiers
+2. Synonym constrained vocabularies 
+> use only one form of the string in the database (define labels, have a system to accept/reject accordingly, and make the abstraction known to users)
+
+Ontology: a set of terms (nucleus, cell, muscle, dendritic cell, etc.) + relationships (has, is, part of, causing, etc.)
+
+10 min left 19:35
+
 
 
 
