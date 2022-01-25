@@ -1,3 +1,12 @@
+# 6. R Basics 
+.Rprofile: special R-script that is executed automatically on startup7. R expects to find it in the user's home directory.
+You can include setwd(), libraries, functions you've defined, etc. 
+Workspace: info about the objects you create in R is stored here. Saving a Workspace is not a great idea, since you might save rubbish, corrupted objects, etc. INSIGHT
+Make good scripts so you can recreate the objects you need. 
+If you expensively/time-consumingly computed, you can save() and later load() them explicitly.
+`save(your_object, file = "your_file_name.RData")`
+
+
 # 5. Setting up Docker: second try
 Tried logging in again: same errors as 1. Setup and Installing Docker
 Tried deleting and re-downloading containers: new error message appeared 
