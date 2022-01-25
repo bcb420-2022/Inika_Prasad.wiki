@@ -1,3 +1,41 @@
+# 4. Bioinfo Basics
+**Objective:** 
+Time estimated: 
+Time taken XXX h
+
+## Progress 
+4.1 Abstractions 
+Time estimated: 20 min, started 19:22, 24 Jan 2022 
+Material adapted from [Abstractions, A Bioinformatics Course, Boris Steipe](https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf)
+* What is an abstraction: creating concepts which map to biological entities in a meaningful way, representable on a computer
+* Examples of abstractions: 
+> * representation of a mol property (sequence, 3D coordinates) 
+> * description of a function/role (transcription factor, enzyme) 
+> * abstract label (gene name, protein name, etc.) 
+> * relationships (node/edge graphs)
+* Problems wth abstractions 
+> * not rich enough to capture property of interest 
+> * ambiguous abstraction 
+> * non-unique abstraction 
+> * abstraction not stable over time
+* Numerically controlled vocabularies 
+* Synonym constrained vocabularies 
+
+10 min left
+
+
+
+Task 2:
+
+## Conclusion & Outlook
+* What I learned 
+
+Next steps: 
+
+## Footnotes & References 
+Material adapted from 
+
+
 # 3. R Basics 
 **Objective:** Use R with Docker and work through any gaps in my knowledge that come up using the tasks in the Modules. 
 **Time estimated:** 4 hours, started 11.00, 24 Jan 2022
@@ -160,11 +198,8 @@ Try making a notebook. Perhaps restarting the computer will help with performanc
 
 # 0. Journal Template 
 **Objective:**
-<div class="time-estimate">
-Time estimated: 2 h; 
-taken XXX h; 
-date started: 2022-MM-DD; date completed: 2022-MM-DD
-</div>
+Time estimated: 
+Time taken XXX h
 
 ## Progress 
 Task 1: 
