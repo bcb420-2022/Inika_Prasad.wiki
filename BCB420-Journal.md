@@ -1,9 +1,56 @@
+# Types of Expression Data Lecture
+## Types of Expression data
+* Gene expression data (not necessarily the gene that we're measuring, rather mRNA) 
+* Genomics: lots of genes rather than a handful. But how do we turn this isnto something meaningful?
+* Normalization & Filtering 
+> * Filter out artefacts in your dataset (genes with low counts)
+> * Read depth/library size: get rid of genes that are shorter or longer. 
+> * Trimmed Men of M-values (method of normalization of RNA seq data) 
+
+1. Microarray expression data (being replaced by RNA-seq)
+> * A chip in a well with probes that match the mRNA 
+> * Compare expression between disease/not disease, for example 
+> * You can use multiple dyes, multiple probes for a given gene. Computational analysis involves collapsing the probes. 
+> * The chip needed to have the probe in order for you to detect the mRNA 
+> * Basic pipeline: isolate mRNA, enrich mRNA, hybridize, stain, scan.
+
+2. Bulk RNASeq expression 
+> * Sequencing not the whole, but "enough" of the genome
+> * Pipeline: Extract mRNA, enrich mRNA, fragment your DNA, (find the unambiguous transcripts that uniquely identify your gene), sequence, FASTQ file generator, run it through an aligner. Count how many times you count the gene – but the longer the gene, the higher the chance of finding the fragments of the gene so normalization is important.
+> * Many different platforms, but mostly from Illumina 
+> * Different ways to do reads: short reads, long reads, direct reads
+> * Most common: Short reads
+> * Parameters to consider: 
+> * *  No. of samples (minimum 6, 3 control 3 disease. Helps reduce outliers. You may not get a strong signal with few samples.) 
+> * * Sample prep 
+> * * Read depth: target no. of sequence reads for each sample (10-30 million generally) 
+> * * Read length 
+> * * Single vs. paired end-reads: important when you're looking for isoforms, or something very specific-. Single is cheaper and more common
+* IMPORTANT: Note the reference genome! The aligned processed files will be available, because the alignment is a computationally intensive file. 
+* Tools relying on a reference genome: TopHat, STAR, HISAT
+* Quantification: Identify no. of transcripts per gene. Tools: RSEM, CuffLinks, MMSeq, HTSeq (popular).
+* Some methods try to account for the fact that long genes show many reads. Example: RPKM/FPKM (read or fragments per kilobase million) or TPM (transcripts per million) or raw counts (more common, do normalization as followup instead of embedding it in the raw data. HTSeq uses raw counts.)
+IMPORTANT: Make sure you know what your base data is! 
+
+3. Single Cell RNAseq expression data (very hard on personal computer)
+
+4. Protein Expression data using Mass spectrometry 
+
+
+
+## Next steps 
+* Choose an expression dataset 
+* What is a good dataset? That's a tricky thing. Good depth, good experiment, but also of interest
+* Look at the data in GO 
+
+
+
 # 6. R Basics 
-.Rprofile: special R-script that is executed automatically on startup7. R expects to find it in the user's home directory.
-You can include setwd(), libraries, functions you've defined, etc. 
-Workspace: info about the objects you create in R is stored here. Saving a Workspace is not a great idea, since you might save rubbish, corrupted objects, etc. INSIGHT
-Make good scripts so you can recreate the objects you need. 
-If you expensively/time-consumingly computed, you can save() and later load() them explicitly.
+* .Rprofile: special R-script that is executed automatically on startup7. R expects to find it in the user's home directory.
+* You can include setwd(), libraries, functions you've defined, etc. 
+* Workspace: info about the objects you create in R is stored here. Saving a Workspace is not a great idea, since you might save rubbish, corrupted objects, etc. INSIGHT
+* Make good scripts so you can recreate the objects you need. 
+* If you expensively/time-consumingly computed, you can save() and later load() them explicitly.
 `save(your_object, file = "your_file_name.RData")`
 
 
