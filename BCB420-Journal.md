@@ -1,4 +1,20 @@
-# Types of Expression Data Lecture
+# 8. Data Exploration & Identifier Mapping 
+* Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
+* mistakenly annotated with wrong identifiers, and their pretty heat map disappeared 
+* Identifier mapping is an important step. Make sure your identifiers are up to date, but they may not match common names 
+* CA125 is Muc16, but people know it as the former
+* When you load your data check.names = FALSE to help your data look okay and your 
+* Filter out data with low counts: provide little evidence for differential expression. There must be minimal expression of the RNA to translated into a protein  (and we are using RNA seq as a proxy for protein activity). Can create noise 
+* EdgeR and DEC are packages for filtering out low counts. Fundament: make sure the genes you keep are expressed in at least 50% (adustable) of your samples. 
+* There's a filter expression function 
+
+
+## To do
+* Download package for indexing GEO  data (Omnibus of Gene Expression, now has microarraw & RNA seq data) (last lecture)
+* getGEOsuppFiles('mydata')
+Put up your data on the wiki
+
+# 7. Types of Expression Data Lecture
 ## Types of Expression data
 * Gene expression data (not necessarily the gene that we're measuring, rather mRNA) 
 * Genomics: lots of genes rather than a handful. But how do we turn this isnto something meaningful?
