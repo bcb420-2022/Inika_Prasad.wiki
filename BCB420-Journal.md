@@ -39,7 +39,7 @@
 * Normalize using BCV and mean
 * Data fits the negative binomial distribution! Very nice.
 
-##Identifier Mapping 
+## Identifier Mapping 
 * Very important in bioinformatics. Just gets worse lol. 
 * Enrichment analysis software are hugely popular, DAVID especially 
 * Using outdated identifiers can severely impact your data
