@@ -4,10 +4,75 @@
 * Identifier mapping is an important step. Make sure your identifiers are up to date, but they may not match common names 
 * CA125 is Muc16, but people know it as the former
 * When you load your data check.names = FALSE to help your data look okay and your 
+
+## Filter out low counts
 * Filter out data with low counts: provide little evidence for differential expression. There must be minimal expression of the RNA to translated into a protein  (and we are using RNA seq as a proxy for protein activity). Can create noise 
 * EdgeR and DEC are packages for filtering out low counts. Fundament: make sure the genes you keep are expressed in at least 50% (adustable) of your samples. 
-* There's a filter expression function 
+* There's a filter expression function in EdgeR
 
+## Define the groups 
+* Column headers contain the info 
+* pull out the relevant columns and make a dataframe
+* Differential Gene Expression List (DGEList) 
+
+## Normalization 
+* Since we want to know about relative expression of data, not absolute data 
+* Read counts are proportional to the length of a transcript 
+* Resd depth & Library effect size 
+* calcNormFactors to normalize. Creates data within the dataframe that reflects scaling factors that it will use to scale downstream analysis. Puts data in bins and normalizes within them
+* norm.factors less than 1 => small number of high count genes predominant in the sample, and so the library size is reduced to compensate 
+* EdgeR 
+* MDS plot (like principal component analysis)
+
+## Dispersion 
+* Common dispersion: across your entire dataset
+* Tagwise dispersion: gene specific 
+* Parameter of the negative binomial model, which EdgeR is based on
+* Count data tends to be Poisson distribution. 
+* RNA-seq is negative binomial distribution 
+* Genes with small counts tend to have a higher degree of variation.
+* dispersion squared is Biological Coefficient of Variation (BCV) and is a measure of how much variation is in the data. WHY NOT USUAL VARIATION??
+* Graphing the BCV creates a visual representation of the mean-variant relationship 
+* Biological causes of the conditions themselves. Technical causes ELEPHANT
+* Use trendline of BCV vs counts per million graph 
+
+* Normalize using BCV and mean
+* Data fits the negative binomial distribution! Very nice.
+
+##Identifier Mapping 
+* Very important in bioinformatics. Just gets worse lol. 
+* Enrichment analysis software are hugely popular, DAVID especially 
+* Using outdated identifiers can severely impact your data
+* If you use data from an old database/publication, make sure your annotations are up-to-date 
+* GO (Gene Ontology) updated monthly, so identifiers in the labs are updated monthly too
+* BioMart ensembl website: lets you load identifiers onto the website and convert them. Good for checking, but quick & dirty 
+
+* Why canät data just contain the relevant identifiers? 
+> * Technology doesn't actually deal with full genes or proteins, it often works with fragments. 
+> * Databases change & get annotated constantly. New genes and regulatory mechanisms are discovered and may become part of the analysis 
+
+## Tools for Identifier Mapping 
+* Ensembl Biomart: make sure R is using the most up to date version.
+* Bioconductor package biomaRt and R package biomartr
+* BridgeDB: restful service (you can get to it with code?). A but flaky sometimes
+
+Biomart
+* library(biomaRt)
+* listMarts()
+* Ensembl Genes version 105 is the latest
+* listEnsemblArchive() so you know which version of the genome
+* Connect to the mart you're interested in (ensembl <- useMart("ensembl")
+* BioGRID stuff! 
+* Find the human dataset using kable and grepl and then specify 
+* IDs start with ENSG, ENSP, ENST (Gene, Protein, Transcript)
+* (The version stuff you don't want .... I think)
+
+* We want to convert ensembl gene ID to HGNC: HUGO Gene Nomeclature Committee. [HGNC](https://www.genenames.org/) symbol is the standard gene name for stuff in humans.
+
+* Consider stashing your conversions to use later. It may change your whole analysis though. But! it's less time & computation-consuming. You can specify a REFREH <- TRUE or FALSE in the beginning of your R notebook
+* use merge command to merge the conversion table and the 
+
+* Prof Isserlin has some code to test whether the notebook compiles 
 
 ## To do
 * Download package for indexing GEO  data (Omnibus of Gene Expression, now has microarraw & RNA seq data) (last lecture)
