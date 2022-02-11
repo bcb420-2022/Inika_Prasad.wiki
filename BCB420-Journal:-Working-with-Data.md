@@ -51,7 +51,7 @@ In addition: Warning messages:
 2: In download.file(url_geo, destfile = localfile, mode = "wb") :
   URL 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz': Timeout of 60 seconds was reached
 
-Task 2:
+Okay, I can't figure out what's wrong right now so I'm going to do a software update on my Mac (macOS Monterey) and try again in a few hours.
 
 ## Conclusion & Outlook
 * What I learned 
