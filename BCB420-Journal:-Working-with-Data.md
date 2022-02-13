@@ -1,36 +1,11 @@
 # 2. Choosing dataset 
-About the knitr: :kable() function: [Info](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html)
+* About the knitr: :kable() function: [Info](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html)
 
-Funny problem: I'm only getting breast cancer datasets when doing a general search...
+* **Error:** I'm only getting breast cancer datasets when doing a general search.
+> **Progress:** The R markdown file I have gives the appropriate data on a friend's computer. 
 
-`sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
-
-             " gse.submission_date,",
-
-             " gse.supplementary_file",
-
-             "FROM",
-
-             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
-
-             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
-
-             "WHERE",
-
-             "  gse.submission_date > '2012-02-12' AND",
-
-
-             "  gpl.organism LIKE '%Homo sapiens%' AND",
-
-             "  gpl.technology LIKE '%high-throughput sequencing%' ",
-
-             "  ORDER BY gse.submission_date DESC",sep=" ")
-
-rs <- dbGetQuery(con,sql)
-dim(rs)`
-knitr::kable(rs[1:20,1:2], format = "markdown")
-
-The R markdown file I have gives the appropriate data on a friend's computer. 
+* **Error:** The script hasn't changed, but fetching the metadata file is proving problematic.
+> **Error message:** Error in download.file(url_geo, destfile = localfile, mode = "wb") download from 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz' failed
 
 
 
