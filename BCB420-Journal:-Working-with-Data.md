@@ -1,4 +1,40 @@
-# 1. Data Selection
+# 2. Choosing dataset 
+About the knitr: :kable() function: [Info](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html)
+
+Funny problem: I'm only getting breast cancer datasets when doing a general search...
+
+`sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+
+             " gse.submission_date,",
+
+             " gse.supplementary_file",
+
+             "FROM",
+
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+
+             "WHERE",
+
+             "  gse.submission_date > '2012-02-12' AND",
+
+
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+
+             "  gpl.technology LIKE '%high-throughput sequencing%' ",
+
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+
+rs <- dbGetQuery(con,sql)
+dim(rs)`
+knitr::kable(rs[1:20,1:2], format = "markdown")
+
+The R markdown file I have gives the appropriate data on a friend's computer. 
+
+
+
+# 1. Getting started
 **Objective:** Choose a dataset fulfilling the following criteria and read the paper/publication associated with the data: 
 * with good coverage;
 * not much older than ten years (quality!);
@@ -29,8 +65,8 @@ Error: package ‘GEOquery’ could not be loaded`
 What R version do I have? It's the first message on the console when you open 
 Don't forget the load the BiocManager & GEOmetadb packages with library(BiocManager) 
 
-dbListTables gives character(0); not sure why. No error message.
-Installed RSQLite package. 
+**Error:** dbListTables gives character(0); not sure why. No error message.
+**Answer:** Installed RSQLite package. 
 
 **But now, a new problem appears**
 
@@ -51,12 +87,12 @@ In addition: Warning messages:
 2: In download.file(url_geo, destfile = localfile, mode = "wb") :
   URL 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz': Timeout of 60 seconds was reached
 
-Okay, I can't figure out what's wrong right now so I'm going to do a software update on my Mac (macOS Monterey) and try again in a few hours.
+Update: I can't figure out what's wrong right now so I'm going to do a software update on my Mac (macOS Monterey) and try again in a few hours.
 
 ## Conclusion & Outlook
-* What I learned 
+The software update ran into issues so I did not pursue it. The code worked the next day, even though I did nothing different. Seems like sometimes waiting it out is the smartest idea. 
 
-Next steps: 
+Next steps:
 
 ## Footnotes & References 
 Material adapted from 
