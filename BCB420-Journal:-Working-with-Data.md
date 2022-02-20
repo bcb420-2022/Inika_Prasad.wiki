@@ -5,10 +5,14 @@ The only data available on the GEO page is for Targeted Microarray seq, which lo
 
 Therefore, I am choosing a new dataset. Some I found interesting...
 
-* Gene expression analysis suggests immunological changes of peripheral blood monocytes in the progression of patients with coronary artery disease, GSE166780, HiSeq X Ten (Homo sapiens), 2021-02-15
-* Effects of IL-4 conditioning on human umbilical cord blood-derived mast cells	GSE165804, Illumina NextSeq 500 (Homo sapiens), 2021-01-29
-* Transcriptome-wide profiling of palmitic acid-exposed astrocytes reveals widespread immunometabolic dysregulation, GSE166500, Illumina HiSeq 2000 (Homo sapiens), 2021-02-09
-* Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05
+* Gene expression analysis suggests immunological changes of peripheral blood monocytes in the progression of patients with coronary artery disease, GSE166780, HiSeq X Ten (Homo sapiens), 2021-02-15. **Cited by 2 articles**. 8 x 3 = 24 samples. .tar supplementary file. 
+[GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166780)
+
+* Effects of IL-4 conditioning on human umbilical cord blood-derived mast cells	GSE165804, Illumina NextSeq 500 (Homo sapiens), 2021-01-29. Cited by 7 articles. **2 x 2 = 4 samples**. [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165804)
+
+* Transcriptome-wide profiling of palmitic acid-exposed astrocytes reveals widespread immunometabolic dysregulation, GSE166500, Illumina HiSeq 2000 (Homo sapiens), 2021-02-09. 5x2x3 = 30 samples, **No publication**
+
+* Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05. 26 samples. Cited by: unavailable. 
 
 
 # 2. Choosing dataset 
