@@ -1,3 +1,16 @@
+# 2.1 Unsuitable dataset
+Dataset not suitable: after trying to access the microarray data that much of the paper is based on, I realize that the authors of the paper compiled the microarray data from a variety of publications. This compiled data is not available on the GEO page, and poses additional problems of trying to compile data from various experiments and ensuring that it is robust, suitable, etc. 
+
+The only data available on the GEO page is for Targeted Microarray seq, which looks at a panel of 72 genes in 483 patients. This is not suitable for further analysis in this BCB420 assignment.
+
+Therefore, I am choosing a new dataset. Some I found interesting...
+
+* Gene expression analysis suggests immunological changes of peripheral blood monocytes in the progression of patients with coronary artery disease, GSE166780, HiSeq X Ten (Homo sapiens), 2021-02-15
+* Effects of IL-4 conditioning on human umbilical cord blood-derived mast cells	GSE165804, Illumina NextSeq 500 (Homo sapiens), 2021-01-29
+* Transcriptome-wide profiling of palmitic acid-exposed astrocytes reveals widespread immunometabolic dysregulation, GSE166500, Illumina HiSeq 2000 (Homo sapiens), 2021-02-09
+* Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05
+
+
 # 2. Choosing dataset 
 * About the knitr: :kable() function: [Info](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html)
 
@@ -7,6 +20,8 @@
 * **Error:** The script hasn't changed, but fetching the metadata file is proving problematic.
 > **Error message:** Error in download.file(url_geo, destfile = localfile, mode = "wb") download from 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz' failed
 
+Decided to choose a dataset from what I could see, so chose GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer"
+Approved by Prof. Isserlin on Monday 14th Feb. 
 
 
 # 1. Getting started
