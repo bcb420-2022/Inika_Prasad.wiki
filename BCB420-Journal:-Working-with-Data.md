@@ -1,14 +1,14 @@
 # 2.2 Accessing the data
-After accessing the data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data is available. 
+After accessing the GSE166780 data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data is available. 
 
 Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
 * If the sample GSM is linked, clicking on it can give you more relevant information about how the data has been treated. 
 > For instance, when looking at the [GEO platform](GSE166253), click on a sample like [GSM5066812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5066812). 
 * Good to write in a reproducible way (with embedded R code) without hardcoding; my work is redoable quickly with a new dataset 
 
-Next step: Time to find yet another dataset
+Next step: Time to choose yet another dataset. 
 
-Option 6: 
+Option 6 (GSE166847): 
 * supplementary file: yes
 * publication: yes 
 * raw counts? 
@@ -17,10 +17,14 @@ Option 6:
 * good sample size?: yes, 4 x 5 = 20 samples
 
 Supplementary_files_format_and_content: csv file of counts
-Raw data are available in SRA
-Processed data are available on Series record
+Raw data are available in SRA. Processed data are available on the Series record.([Source: GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847))
+This means that I would have to use the SRAdb package to access the raw data. Concerns:
+* Is it different from GEOmetadb for downstream analysis? 
+* Are we supposed to only use GEO for this project? 
+* Would the code I have already written be redundant? 
 
-Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
+Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. Source:[GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
+
 FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
 
 
@@ -46,7 +50,7 @@ Result: Therefore, I am choosing a new dataset.
 
 6. Gene expression after knockdown of transcription factors in human iPSC-derived cardiac myocytes, GSE166823, NextSeq 550 (Homo sapiens), 2021-02-16. 11 experimental groups including 1 control. 11 x 3 samples. **Publication unavailable**
 
-Option 1 seems like the most suitable: it has a good number of samples, an extensive and thorough publication associated with it, and supplementary file with raw data. 
+**Decision:** Option 1 (GSE166780) seems like the most suitable. It has a good number of samples, an extensive and thorough publication associated with it, and a supplementary file with raw data. 
 
 
 # 2. Choosing dataset 
@@ -119,8 +123,3 @@ Update: I can't figure out what's wrong right now so I'm going to do a software 
 
 ## Conclusion & Outlook
 The software update ran into issues so I did not pursue it. The code worked the next day, even though I did nothing different. Seems like sometimes waiting it out is the smartest idea. 
-
-Next steps:
-
-## Footnotes & References 
-Material adapted from 
