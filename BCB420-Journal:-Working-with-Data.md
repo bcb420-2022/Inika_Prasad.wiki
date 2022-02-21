@@ -1,5 +1,7 @@
 # 2.2 Accessing the data
-After accessing the data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identifcal to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. 
+After accessing the data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data seems available. 
+
+Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
 
 Time to find yet another dataset
 
