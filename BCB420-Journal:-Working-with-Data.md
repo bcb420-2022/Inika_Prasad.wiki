@@ -53,7 +53,14 @@ FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC81
 Useful link for RNAseq data: [Guide to creating design matrices for gene expression experiments](https://master.bioconductor.org/packages/release/workflows/vignettes/RNAseq123/inst/doc/designmatrices.html#control-versus-the-rest)
 
 More options for datasets:
-7. 
+
+7. PD-1 is imprinted on cytomegalovirus-specific CD4+ T cells and attenuates Th1 cytokine production whilst maintaining cytotoxicity, [GSE165952](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi), supplementary file counts matrix available, 2 x 12 + 1 = 13 samples
+
+8. Gene expression analyses of hematopoietic stem and progenitor cells treated with extracellular vesicles isolated from adult and fetal MSCs, [GSE165921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165921), 3 x 3 samples, ENSEMBL IDs + counts (normalized?)
+
+9. GDF11 rapidly increases lipid accumulation in liver cancer cells through ALK5-dependent signaling, [GSE165842](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165842)
+
+10. Recurrent human papillomavirus-related head and neck cancer undergoes metabolic re-programming and is driven by oxidative phosphorylation,  [GSE165883](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi), 10 x 2 samples. Primary tumour vs recurrent tumour. 
 
 
 # 2. Choosing dataset 
