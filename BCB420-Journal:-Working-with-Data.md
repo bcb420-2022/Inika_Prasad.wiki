@@ -8,15 +8,6 @@ Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-
 
 Next step: Time to find yet another dataset
 
-
-
-# 2.1 Unsuitable dataset: choosing anew 
-Issue: GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer" is not suitable for BCB420. 
-Rationale: After trying to access the microarray data that much of the paper is based on, I realize that the authors of the paper compiled the microarray data from a variety of publications. This compiled data is not available on the GEO page, and poses additional problems of trying to compile data from various experiments and ensuring that it is robust, suitable, etc. 
-
-The only data available on the GEO page is for Targeted Microarray seq, which looks at a panel of 72 genes in 483 patients. This is not suitable for further analysis in this BCB420 assignment.
-
-Result: Therefore, I am choosing a new dataset. 
 Option 6: 
 * supplementary file: yes
 * publication: yes 
@@ -32,6 +23,15 @@ Processed data are available on Series record
 Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
 FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
 
+
+
+# 2.1 Unsuitable dataset: choosing anew 
+Issue: GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer" is not suitable for BCB420. 
+Rationale: After trying to access the microarray data that much of the paper is based on, I realize that the authors of the paper compiled the microarray data from a variety of publications. This compiled data is not available on the GEO page, and poses additional problems of trying to compile data from various experiments and ensuring that it is robust, suitable, etc. 
+
+The only data available on the GEO page is for Targeted Microarray seq, which looks at a panel of 72 genes in 483 patients. This is not suitable for further analysis in this BCB420 assignment.
+
+Result: Therefore, I am choosing a new dataset. 
 
 1. Gene expression analysis suggests immunological changes of peripheral blood monocytes in the progression of patients with coronary artery disease, GSE166780, HiSeq X Ten (Homo sapiens), 2021-02-15. **Cited by 2 articles**. 8 x 3 = 24 samples. .tar supplementary file. 
 [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166780)
