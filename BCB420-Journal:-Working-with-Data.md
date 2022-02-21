@@ -21,7 +21,9 @@ Raw data are available in SRA. Processed data are available on the Series record
 This means that I would have to use the SRAdb package to access the raw data. Concerns:
 * Is it different from GEOmetadb for downstream analysis? No, because we read the data into a dataframe and matrix later, which is identifcal no matter the source of the data. 
 * * But! the SRA file may contain un-aligned, untrimmed, or even FASTQ sequences. ([Source](https://www.biostars.org/p/98355/#:~:text=What%20is%20the%20difference%20between%20GEO%20and%20SRA%20ncbi%20databases%3F,-1&text=I%20found%20that%20GEO%20holds,%22raw%20sequence%20data%20files%22.))
-* * For high-throughput sequencing, " ([(Source: GEO)](For high-throughput sequencing, GEO brokers the complete set of raw data files, e.g., FASTQ, to the SRA database on your behalf.)
+* * For high-throughput sequencing, GEO brokers the complete set of raw data files, e.g., FASTQ, to the SRA database on your behalf. ([(Source: GEO)](https://www.ncbi.nlm.nih.gov/geo/info/faq.html)
+* * Whether I can use this dataset depends on the type of RAW data that is present in the SRA database. If it's FASTQ files then it isn't feasible to align. If it's counts per million with ENSEMBL gene IDs then we're good. 
+
 * Are we supposed to only use GEO for this project? 
 * Would the code I have already written be redundant? No, because the GEO page still holds valid information about the project and paper, even though the raw data is being accessed with SRA.
 
