@@ -1,38 +1,5 @@
 # 2.2 Accessing the data
-After accessing the GSE166780 data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data is available. 
 
-Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
-* If the sample GSM is linked, clicking on it can give you more relevant information about how the data has been treated. 
-> For instance, when looking at the [GEO platform](GSE166253), click on a sample like [GSM5066812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5066812). 
-* Good to write in a reproducible way (with embedded R code) without hardcoding; my work is redoable quickly with a new dataset 
-
-Next step: Time to choose yet another dataset. 
-
-Option 6 (GSE166847): 
-* supplementary file: yes
-* publication: yes 
-* raw counts? 
-* non-normalized?
-* non-gene mapped? 
-* good sample size?: yes, 4 x 5 = 20 samples
-
-Supplementary_files_format_and_content: csv file of counts
-Raw data are available in SRA. Processed data are available on the Series record.([Source: GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847))
-This means that I would have to use the SRAdb package to access the raw data. Concerns:
-* Is it different from GEOmetadb for downstream analysis? No, because we read the data into a dataframe and matrix later, which is identifcal no matter the source of the data. 
-* * But! the SRA file may contain un-aligned, untrimmed, or even FASTQ sequences. ([Source](https://www.biostars.org/p/98355/#:~:text=What%20is%20the%20difference%20between%20GEO%20and%20SRA%20ncbi%20databases%3F,-1&text=I%20found%20that%20GEO%20holds,%22raw%20sequence%20data%20files%22.))
-* * For high-throughput sequencing, GEO brokers the complete set of raw data files, e.g., FASTQ, to the SRA database on your behalf. ([(Source: GEO)](https://www.ncbi.nlm.nih.gov/geo/info/faq.html)
-* * Whether I can use this dataset depends on the type of RAW data that is present in the SRA database. If it's FASTQ files then it isn't feasible to align. If it's counts per million with ENSEMBL gene IDs then we're good. 
-* * It is, in fact, a FASTQ file (Source: [SRA page](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA702119&o=acc_s%3Aa))
-
-* Are we supposed to only use GEO for this project? 
-* Would the code I have already written be redundant? No, because the GEO page still holds valid information about the project and paper, even though the raw data is being accessed with SRA.
-
-Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. Source:[GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
-
-FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
-
-RNAseq data: [Guide to creating design matrices for gene expression experiments](https://master.bioconductor.org/packages/release/workflows/vignettes/RNAseq123/inst/doc/designmatrices.html#control-versus-the-rest)
 
 # 2.1 Unsuitable dataset: choosing anew 
 Issue: GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer" is not suitable for BCB420. 
@@ -51,11 +18,42 @@ Result: Therefore, I am choosing a new dataset.
 
 4. Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05. 26 samples. **The associated paper is not linked on GEO and vice versa.** Cited by: unavailable. 
 
-5. Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq)	GSE166847, Illumina HiSeq 2500 (Homo sapiens), 2021-02-16
+5. Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq)	GSE166847, Illumina HiSeq 2500 (Homo sapiens), 2021-02-16. 
 
 6. Gene expression after knockdown of transcription factors in human iPSC-derived cardiac myocytes, GSE166823, NextSeq 550 (Homo sapiens), 2021-02-16. 11 experimental groups including 1 control. 11 x 3 samples. **Publication unavailable**
 
 **Decision:** Option 1 (GSE166780) seems like the most suitable. It has a good number of samples, an extensive and thorough publication associated with it, and a supplementary file with raw data. 
+
+After accessing the OPTION 1 (GSE166780) data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data is available. 
+
+Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
+* If the sample GSM is linked, clicking on it can give you more relevant information about how the data has been treated. 
+> For instance, when looking at the [GEO platform](GSE166253), click on a sample like [GSM5066812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5066812). 
+* Good to write in a reproducible way (with embedded R code) without hardcoding; my work is redoable quickly with a new dataset 
+
+Next step: Time to choose yet another dataset. 
+
+Option 5: Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes(GSE166847): supplementary file available, good sample size?: yes, 4 x 5 = 20 samples.
+* Supplementary_files_format_and_content: csv file of counts
+* Raw data are available in SRA. Processed data are available on the Series record.([Source: GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847))
+* Therefore, SRAdb package required to access the raw data. Concerns:
+* Is it different from GEOmetadb for downstream analysis? No, because we read the data into a dataframe and matrix later, which is identifcal no matter the source of the data. 
+* * But! the SRA file may contain un-aligned, untrimmed, or even FASTQ sequences. ([Source](https://www.biostars.org/p/98355/#:~:text=What%20is%20the%20difference%20between%20GEO%20and%20SRA%20ncbi%20databases%3F,-1&text=I%20found%20that%20GEO%20holds,%22raw%20sequence%20data%20files%22.))
+* * For high-throughput sequencing, GEO brokers the complete set of raw data files, e.g., FASTQ, to the SRA database on your behalf. ([(Source: GEO)](https://www.ncbi.nlm.nih.gov/geo/info/faq.html)
+* * Whether I can use this dataset depends on the type of RAW data that is present in the SRA database. If it's FASTQ files then it isn't feasible to align. If it's counts per million with ENSEMBL gene IDs then we're good. 
+* * **It is, in fact, a FASTQ file** (Source: [SRA page](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA702119&o=acc_s%3Aa))
+
+* Are we supposed to only use GEO for this project? 
+* Would the code I have already written be redundant? No, because the GEO page still holds valid information about the project and paper, even though the raw data is being accessed with SRA.
+
+Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. Source:[GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
+
+FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
+
+Useful link for RNAseq data: [Guide to creating design matrices for gene expression experiments](https://master.bioconductor.org/packages/release/workflows/vignettes/RNAseq123/inst/doc/designmatrices.html#control-versus-the-rest)
+
+More options for datasets:
+7. 
 
 
 # 2. Choosing dataset 
