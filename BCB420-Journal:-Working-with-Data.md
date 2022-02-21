@@ -1,9 +1,13 @@
 # 2.2 Accessing the data
-After accessing the data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data seems available. 
+After accessing the data, it appears to be cleaned and normalized already. Gene identifiers are mapped, and the data accessed via GEO accession number on R is identical to the Supplementary material where FPKM (fragments per kilobase per million mapped reads) for annotated genes. No raw data is available. 
 
 Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
+* If the sample GSM is linked, clicking on it can give you more relevant information about how the data has been treated. 
+* Good to write in a reproducible way (with embedded R code) without hardcoding; my work is redoable quickly with a new dataset 
 
-Time to find yet another dataset
+Next step: Time to find yet another dataset
+
+
 
 # 2.1 Unsuitable dataset: choosing anew 
 Issue: GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer" is not suitable for BCB420. 
