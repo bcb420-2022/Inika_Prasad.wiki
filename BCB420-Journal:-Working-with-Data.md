@@ -19,9 +19,9 @@ Option 6 (GSE166847):
 Supplementary_files_format_and_content: csv file of counts
 Raw data are available in SRA. Processed data are available on the Series record.([Source: GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847))
 This means that I would have to use the SRAdb package to access the raw data. Concerns:
-* Is it different from GEOmetadb for downstream analysis? 
+* Is it different from GEOmetadb for downstream analysis? No, because we read the data into a dataframe and matrix later, which is identifcal no matter the source of the data. 
 * Are we supposed to only use GEO for this project? 
-* Would the code I have already written be redundant? 
+* Would the code I have already written be redundant? No, because the GEO page still holds valid information about the project and paper, even though the raw data is being accessed with SRA.
 
 Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. Source:[GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
 
