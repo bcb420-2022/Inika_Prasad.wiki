@@ -3,6 +3,7 @@ After accessing the data, it appears to be cleaned and normalized already. Gene 
 
 Lesson learned: the file name having RAW in it doesn't mean the data is raw (un-annotated or non-normalized) 
 * If the sample GSM is linked, clicking on it can give you more relevant information about how the data has been treated. 
+> For instance, when looking at the [GEO platform](GSE166253), click on a sample like [GSM5066812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5066812). 
 * Good to write in a reproducible way (with embedded R code) without hardcoding; my work is redoable quickly with a new dataset 
 
 Next step: Time to find yet another dataset
@@ -15,7 +16,22 @@ Rationale: After trying to access the microarray data that much of the paper is 
 
 The only data available on the GEO page is for Targeted Microarray seq, which looks at a panel of 72 genes in 483 patients. This is not suitable for further analysis in this BCB420 assignment.
 
-Result: Therefore, I am choosing a new dataset. Some I found interesting...
+Result: Therefore, I am choosing a new dataset. 
+Option 6: 
+* supplementary file: yes
+* publication: yes 
+* raw counts? 
+* non-normalized?
+* non-gene mapped? 
+* good sample size?: yes, 4 x 5 = 20 samples
+
+Supplementary_files_format_and_content: csv file of counts
+Raw data are available in SRA
+Processed data are available on Series record
+
+Note: Differential gene expression and ontology analyses were performed using DESeq2 and GOseq respectively. [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847)
+FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
+
 
 1. Gene expression analysis suggests immunological changes of peripheral blood monocytes in the progression of patients with coronary artery disease, GSE166780, HiSeq X Ten (Homo sapiens), 2021-02-15. **Cited by 2 articles**. 8 x 3 = 24 samples. .tar supplementary file. 
 [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166780)
@@ -24,7 +40,11 @@ Result: Therefore, I am choosing a new dataset. Some I found interesting...
 
 3. Transcriptome-wide profiling of palmitic acid-exposed astrocytes reveals widespread immunometabolic dysregulation, GSE166500, Illumina HiSeq 2000 (Homo sapiens), 2021-02-09. 5x2x3 = 30 samples, **No publication**
 
-4. Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05. 26 samples. Cited by: unavailable. 
+4. Transcriptomic characteristics and impaired immune function of patients who retest positive for SARS-CoV-2 RNA, GSE166253, HiSeq X Ten (Homo sapiens), 2021-02-05. 26 samples. **The associated paper is not linked on GEO and vice versa.** Cited by: unavailable. 
+
+5. Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq)	GSE166847, Illumina HiSeq 2500 (Homo sapiens), 2021-02-16
+
+6. Gene expression after knockdown of transcription factors in human iPSC-derived cardiac myocytes, GSE166823, NextSeq 550 (Homo sapiens), 2021-02-16. 11 experimental groups including 1 control. 11 x 3 samples. **Publication unavailable**
 
 Option 1 seems like the most suitable: it has a good number of samples, an extensive and thorough publication associated with it, and supplementary file with raw data. 
 
