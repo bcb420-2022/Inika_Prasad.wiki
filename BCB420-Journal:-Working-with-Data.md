@@ -23,6 +23,7 @@ This means that I would have to use the SRAdb package to access the raw data. Co
 * * But! the SRA file may contain un-aligned, untrimmed, or even FASTQ sequences. ([Source](https://www.biostars.org/p/98355/#:~:text=What%20is%20the%20difference%20between%20GEO%20and%20SRA%20ncbi%20databases%3F,-1&text=I%20found%20that%20GEO%20holds,%22raw%20sequence%20data%20files%22.))
 * * For high-throughput sequencing, GEO brokers the complete set of raw data files, e.g., FASTQ, to the SRA database on your behalf. ([(Source: GEO)](https://www.ncbi.nlm.nih.gov/geo/info/faq.html)
 * * Whether I can use this dataset depends on the type of RAW data that is present in the SRA database. If it's FASTQ files then it isn't feasible to align. If it's counts per million with ENSEMBL gene IDs then we're good. 
+* * It is, in fact, a FASTQ file (Source: [SRA page](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA702119&o=acc_s%3Aa))
 
 * Are we supposed to only use GEO for this project? 
 * Would the code I have already written be redundant? No, because the GEO page still holds valid information about the project and paper, even though the raw data is being accessed with SRA.
@@ -31,7 +32,7 @@ Note: Differential gene expression and ontology analyses were performed using DE
 
 FDR correction was used ([Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187939/#:~:text=In%20HPA%20cells%2C-,expression%20of%201240%20genes%20were%20significantly%20(p%3C0.05)%20altered%20in,),-.%20Volcano%20plots%20displaying))
 
-
+RNAseq data: [Guide to creating design matrices for gene expression experiments](https://master.bioconductor.org/packages/release/workflows/vignettes/RNAseq123/inst/doc/designmatrices.html#control-versus-the-rest)
 
 # 2.1 Unsuitable dataset: choosing anew 
 Issue: GSE113863 associated with "An assessment of prognostic immunity markers in breast cancer" is not suitable for BCB420. 
