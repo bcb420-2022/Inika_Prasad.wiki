@@ -1,4 +1,13 @@
-# 2.2 Working with the data 
+# 2.3 Submitting & reflections
+* A lot of the work in this assignment was just choosing the dataset, and I spent about 3-4 hours picking out my first dataset. When I realized it wouldn't work, I spent another 4 hours picking another one and getting acquainted with it. 
+* The sample code from the lectures was very useful–it helped me figure out which functions to use, and which packages were useful. 
+* Polishing the notebook by adding figure legends, headings, table of contents, and making colours aesthetically pleasing took surprising amounts of time in the end: almost 1.5 hours. 
+* Making sure everything is correctly uploaded and linked on GitHub...I upload the .Rmd file & .html file to my repository? And then link the .Rmd file from the StudentWiki page? 
+
+[R Notebook for Assignment 1](https://github.com/bcb420-2022/Inika_Prasad/blob/fef0ee1cee7924b6e990c2cec1ecba1a0cf52d24/RNotebook_20Feb.Rmd)
+
+
+# 2.2 Working with the data: Normalization 
 Normalization by library size:
 * Total count normalizations - values in sample/total reads for the run. Transcript length NOT factored in.
 * RPKM (read per kilobase per million mapped reads). Transcript length factored in.
