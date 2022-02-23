@@ -1,4 +1,23 @@
-# 2.2 Accessing the data
+# 2.2 Working with the data 
+Normalization by library size:
+* Total count normalizations - values in sample/total reads for the run. Transcript length NOT factored in.
+* RPKM (read per kilobase per million mapped reads). Transcript length factored in.
+* FPKM (fragments per kilobase per million mapped reads). Transcript length factored in.
+
+Normalization by distribution 
+Assumptions: 
+1. Differentially expressed and non-differentially expressed genes behave the same way. Technical variations in the data will effect both.
+2. The data is roughly balanced - a gene up regulated is one sample is
+correspondingly down-regulated in the other. Similar numbers 
+* Z-scored normalization: converts into standard normal distribution
+
+Specialized normalization methods for RNA-Seq
+Assumptions: most genes are not differentially expressed.
+* TMM: Trimmed Mean of M-values. EdgeR package
+* RLE: Relative Log Expression. DESeq package. 
+
+More about the TMM Method:
+* based on the M vs A plot 
 
 
 # 2.1 Unsuitable dataset: choosing anew 
@@ -56,11 +75,11 @@ More options for datasets:
 
 7. PD-1 is imprinted on cytomegalovirus-specific CD4+ T cells and attenuates Th1 cytokine production whilst maintaining cytotoxicity, [GSE165952](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi), supplementary file counts matrix available, 2 x 12 + 1 = 13 samples
 
-8. Gene expression analyses of hematopoietic stem and progenitor cells treated with extracellular vesicles isolated from adult and fetal MSCs, [GSE165921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165921), 3 x 3 samples, ENSEMBL IDs + counts (normalized?)
+8. Gene expression analyses of hematopoietic stem and progenitor cells treated with extracellular vesicles isolated from adult and fetal MSCs, [GSE165921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165921), 3 x 3 samples, ENSEMBL IDs + counts (normalized?). .tar data 
 
 9. GDF11 rapidly increases lipid accumulation in liver cancer cells through ALK5-dependent signaling, [GSE165842](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165842)
 
-10. Recurrent human papillomavirus-related head and neck cancer undergoes metabolic re-programming and is driven by oxidative phosphorylation,  [GSE165883](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi), 10 x 2 samples. Primary tumour vs recurrent tumour. 
+10. Recurrent human papillomavirus-related head and neck cancer undergoes metabolic re-programming and is driven by oxidative phosphorylation,  [GSE165883](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi), 10 x 2 samples. Primary tumour vs recurrent tumour. Genes mapped. **Normalized?**
 
 11. Dopamine Receptor Antagonists and Radiation Create a Metabolic Vulnerability in Mouse Models of Glioblastoma. 3 samples per condition, many different conditions. [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165624](GSE165624)
 
