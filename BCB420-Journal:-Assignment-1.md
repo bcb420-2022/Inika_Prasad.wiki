@@ -3,6 +3,7 @@
 * The sample code from the lectures was very useful–it helped me figure out which functions to use, and which packages were useful. 
 * Polishing the notebook by adding figure legends, headings, table of contents, and making colours aesthetically pleasing took surprising amounts of time in the end: almost 1.5 hours. 
 * Making sure everything is correctly uploaded and linked on GitHub...I upload the .Rmd file & .html file to my repository? And then link the .Rmd file from the StudentWiki page? 
+* I made most of my notes about the assignment in the R notebook. How can I use this journal better for next time?
 
 [R Notebook for Assignment 1](https://github.com/bcb420-2022/Inika_Prasad/blob/fef0ee1cee7924b6e990c2cec1ecba1a0cf52d24/RNotebook_20Feb.Rmd)
 
