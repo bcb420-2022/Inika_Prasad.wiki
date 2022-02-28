@@ -1,4 +1,4 @@
-# [COSMIC Cancer Gene Census](https://cancer.sanger.ac.uk/cosmic/curation)
+# [COSMIC: Cancer Gene Census](https://cancer.sanger.ac.uk/cosmic/curation)
 **A cancer gene census from the Catalogue of Somatic Mutations in Cancer (COSMIC)**
 
 ## Type of data and the information it offers
