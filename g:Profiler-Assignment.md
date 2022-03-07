@@ -30,7 +30,6 @@ The following numbers of genes are present in my query as well as my term.
 * **Reactome Immune System**: 218
 * **Wiki Pathways TYROBP causal network in microglia**: 27
 
-
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
 Reduce the term size from 5 to 200 genes 
@@ -38,9 +37,11 @@ Reduce the term size from 5 to 200 genes
 * Reactome: Immunoregulatory interactions between a Lymphoid (REAC:R-HSA-198933)
 * Wiki Pathways: TYROBP causal network in microglia (WP:WP3945)
 
+It changed the results for GO Biological Process and Reactome 
+
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+What are the 4 ovarian cancer subtypes? 
 
-
-1. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-1. Don't forget to update your journal with your results. 
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+Download CSV
 
