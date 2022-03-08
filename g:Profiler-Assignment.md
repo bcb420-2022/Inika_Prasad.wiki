@@ -21,7 +21,7 @@ For example, with HLA-DQA1 and SIGLEC5. Strategy: select the ENSEMBL ID with the
 * **Reactome Immune System**: 2041
 * **Wiki Pathways TYROBP causal network in microglia**: 63
 
-Why is the number of genes in my query different for each of the datasets? 
+Why is the number of genes in my query different for each of the datasets? Because some genes are not described in the datasets and so they are excluded from the query. 
 
 3. How many genes from our query are found in the above genesets?
 The following numbers of genes are present in my query as well as my term.
@@ -33,7 +33,7 @@ The following numbers of genes are present in my query as well as my term.
 
 Reduce the term size from 5 to 200 genes changed the results for GO Biological Process and Reactome. This helps exclude the umbrella terms with many genes included (immune system process is very general and has hundreds of genes. By limiting the terms we get more specific answers
 * **GO Biological Process:** antigen processing and presentation (GO:0019882)
-* **Reactome:** Immunoregulatory interactions between a Lymphoid (REAC:R-HSA-198933)
+* **Reactome:** Immunoregulatory interactions between a Lymphoid and non-Lymphoid cell (REAC:R-HSA-198933)
 * **Wiki Pathways: **TYROBP causal network in microglia (WP:WP3945)
 
 
@@ -43,12 +43,18 @@ This list likely came from immuno subtype
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
-Downloading CSV and searching for TFEC gives no results. 
+Downloading CSV (All Results not selected) and searching for TFEC gives no results. 
 
 Based on the [g Profiler FAQ page](https://biit.cs.ut.ee/gprofiler/page/faq): For a small query of not directly related genes, no terms might show up as significant. If you still want to explore to which of the terms the input genes belong, then please pick the All results option from advanced options section. In this way you can explore all the terms where at least one input gene belongs to.
 
 Searching for TFEC alone also does not give results unless the "All Results" parameter is selected. We can thus obtain the full list of gene-term relationships or check particular terms because gProfiler is no longer giving only the statistically significant results after multiple correction is applied. [Source](https://biit.cs.ut.ee/gprofiler/page/docs#significance_filter)
 
 Bonferroni correction is more stringent than the Benjamini Hochberg FDR. 
+GEM: Generic Enrichment Map 
+In the R package: gost is the function to query gprofiler
+gprofiler2 is the package 
+Benjamini-hochberg is called FDR
+Exclude KEGG since you can't download the datasets because one needs to pay 
+
 
 
