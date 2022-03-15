@@ -14,8 +14,11 @@ What annotation data?
 
 
 Task 2: Managing references (1 hour estimated) 
+Took 20 minutes. Save your references as a .txt file and you can convert it to a .bib file on the Mac itself. 
+
 
 Task 3: Uploading all data correctly (30-40 min estimated) 
+The child node is giving me a lot of trouble. Knitting Assignment 1 into a trial document works just fine, and I am able to access objects from Assignment 1. However, when I try to do it in Assignment 2, I get the error message "Duplicate chunk label". Apparently, it's because plots will get overwritten if I have chunks that are named the same way (i.e. the default "unnamed chunk"). So I'm going through to label all my chunks in A1. 
 
 Conclusion & Outlook
 What I learned
