@@ -20,6 +20,13 @@ Took 20 minutes. Save your references as a .txt file and you can convert it to a
 Task 3: Uploading all data correctly (30-40 min estimated) 
 The child node is giving me a lot of trouble. Knitting Assignment 1 into a trial document works just fine, and I am able to access objects from Assignment 1. However, when I try to do it in Assignment 2, I get the error message "Duplicate chunk label". Apparently, it's because plots will get overwritten if I have chunks that are named the same way (i.e. the default "unnamed chunk"). So I'm going through to label all my chunks in A1. 
 
+All chunks in A1 labelled, error persists. Also get the message 
+
+`Error: The name of the input file cannot contain the special shell characters: [ <>()|\:&;#?*'] (attempted to copy to a version without those characters 'BCB420-Assignment-2.Rmd' however that file already exists)
+Execution halted`
+
+Trying to rename my file to not include any spaces. 
+
 Conclusion & Outlook
 What I learned
 Next steps:
