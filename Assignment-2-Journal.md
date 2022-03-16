@@ -1,4 +1,6 @@
 # Assignment 2 
+HTML Compiled Notebook: [A2_InikaPrasad-InikaPrasad.html](https://github.com/bcb420-2022/Inika_Prasad/blob/main/A2_InikaPrasad-InikaPrasad.html)
+
 Objective: 
 Time estimated: 5 hours 
 Time taken XXX h
