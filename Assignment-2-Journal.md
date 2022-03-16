@@ -25,7 +25,11 @@ All chunks in A1 labelled, error persists. Also get the message
 `Error: The name of the input file cannot contain the special shell characters: [ <>()|\:&;#?*'] (attempted to copy to a version without those characters 'BCB420-Assignment-2.Rmd' however that file already exists)
 Execution halted`
 
-Trying to rename my file to not include any spaces. 
+Trying to rename my file to not include any spaces. Error in file(con, "r" : cannot open the connection)
+
+Looking at the files tab in R, it seems that A1_InikaPrasad/InikaPrasad has been renamed to A2_InikaPrasad:InikaPrasad. Changing the knit_child filename to this worked!
+
+Trying after renaming and new session: 
 
 Conclusion & Outlook
 What I learned
