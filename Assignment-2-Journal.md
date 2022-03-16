@@ -6,7 +6,16 @@ Time taken XXX h
 Progress
 Task 1:
 MA plot/volcano plot
+
 Heat map + explanations 
+
+* Package ComplexHeatmap is not able to load, and so the heatmap doesn't have any colours. 
+* The error message is `Error: package or namespace load failed for ‘ComplexHeatmap’:
+.onLoad failed in loadNamespace() for 'Cairo'`
+* Looking online, this seems to be a Mac OS graphics problem. [May need to install XQuartz](https://support.bioconductor.org/p/p133999/#p134005)
+* Xquartz starts a graphics device driver for the macOS system. It supports plotting both to the screen (the default) and to various graphics file formats. (Source: help file for Quartz)
+* It must be installed manually since the Mac OS X ([(Source: Download R for Mac](https://cran.r-project.org/bin/macosx/)
+
 Thresholded gene set enrichment 
 * download the gprofiler2 package: done 
 * 
