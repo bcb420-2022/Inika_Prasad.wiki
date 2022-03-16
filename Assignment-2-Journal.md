@@ -15,6 +15,10 @@ Heat map + explanations
 * Looking online, this seems to be a Mac OS graphics problem. [May need to install XQuartz](https://support.bioconductor.org/p/p133999/#p134005)
 * Xquartz starts a graphics device driver for the macOS system. It supports plotting both to the screen (the default) and to various graphics file formats. (Source: help file for Quartz)
 * It must be installed manually since the Mac OS X ([(Source: Download R for Mac](https://cran.r-project.org/bin/macosx/)
+*XQuartz installed and ComplexHeatMap package is now loaded
+* I think my data has too many rows? I get a warning `use_raster` is automatically set to TRUE for a matrix with more than 2000 rows. You can control `use_raster` argument by explicitly setting TRUE/FALSE to it.`
+* `'magick' package is suggested to install to give better rasterization.`
+* Downloaded the magick package and 
 
 Thresholded gene set enrichment 
 * download the gprofiler2 package: done 
