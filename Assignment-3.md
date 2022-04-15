@@ -23,9 +23,13 @@ Doing the GSEA assignment to get familiar with the GSEA app
 * .rnk files should be converted to text files 
 * you need a file with your genes and ranks (.txt) and a geneset (you can choose one from GSEA itself or get something like the BaderLab geneset)
 * For RNA-seq data, use permutation by geneset, not phenotype
-* Metric for ranking genes? Options are signal-to-noise ratio (S2N), ratio of average expression from two classes (Ratio), T-test statistic (T-test), or the Pearson correlation coefficient
+* Metric for ranking genes? Options are signal-to-noise ratio (S2N), Ratio, T-test, Pearson, etc. 
 * What are the phenotype labels? Mesenchymal and Immuno? 
 Error: No templates specified. Please load a CLS file and choose the phenotype labels. 
-* Found information about the [GSEAPreRanked Tool](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_GSEAPreranked_Page). Bingo. 
+You have to make a .cls file specifying samples, labels, etc. But I don't have such a file. Do I make one?
 
-*Trying to run. 1000 Permutations. Started 18:48 
+I googled pre-ranked GSEA and...
+* Found information about the [GSEAPreRanked Tool](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_GSEAPreranked_Page). Bingo. 
+*Trying to run. 1000 Permutations. Started 18:48. Ended 18:52. File gives...
+* [Guide to interpret GSEA results](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results)
+
