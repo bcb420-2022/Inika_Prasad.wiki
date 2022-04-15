@@ -33,3 +33,10 @@ I googled pre-ranked GSEA and...
 *Trying to run. 1000 Permutations. Started 18:48. Ended 18:52. File gives...
 * [Guide to interpret GSEA results](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results)
 
+## Making my own ranked list 
+* Does the p-value in the following formula mean adjusted p-value? Pre- or post- Benjamini-Hockberg correction? -log10(pvalue) * sign(logFC)
+* Probably means the adjusted one, since that's what we used to make decisions about significant in the thresholded gene analysis. 
+* So I did not have a list of the adjusted p-values from Assignment 2 since I used the function decideTestsDGE which gives a matrix where each gene is assigned 1,0, or -1 depending on whether it's sig downreg, not sig, or sig upreg. 
+* Found function to adjust p-values and actually see said adjusted p-values: [p.adjust](https://support.bioconductor.org/p/74097/#74102). Number of significantly up or down reg genes match the results from decideTestsDGE. 
+* Make a new dataframe with gene names, adjusted p-values, log FC, and a column with -log10(pvalue) * sign(logFC)
+
