@@ -12,10 +12,20 @@
 * From Ruth Isserlin's _Example of running GSEA from R_ for Course BCB420H1S
 * Plan:
 1. Assign ranks to genes based on -log10(pvalue) * sign(logFC). Do I already have this ranked data?
-2. Call Java jar in R 
+2. Call Java jar in R. New plan: run analysis on GSEA app
 3. Run GSEA and look at index file (time unknown) 
 4. Download Bader lab geneset (.gmt) with HGNC symbols, GO Biological Processes and All Pwathways, and no Inferred from Electronic Annotation. 
 5. Limit geneset size between 15 and 200 preliminarily. 
 
 [Bader Lab dataset from April 01, 2022](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt)
  
+Doing the GSEA assignment to get familiar with the GSEA app
+* .rnk files should be converted to text files 
+* you need a file with your genes and ranks (.txt) and a geneset (you can choose one from GSEA itself or get something like the BaderLab geneset)
+* For RNA-seq data, use permutation by geneset, not phenotype
+* Metric for ranking genes? Options are signal-to-noise ratio (S2N), ratio of average expression from two classes (Ratio), T-test statistic (T-test), or the Pearson correlation coefficient
+* What are the phenotype labels? Mesenchymal and Immuno? 
+Error: No templates specified. Please load a CLS file and choose the phenotype labels. 
+* Found information about the [GSEAPreRanked Tool](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_GSEAPreranked_Page). Bingo. 
+
+*Trying to run. 1000 Permutations. Started 18:48 
