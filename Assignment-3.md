@@ -39,4 +39,8 @@ I googled pre-ranked GSEA and...
 * So I did not have a list of the adjusted p-values from Assignment 2 since I used the function decideTestsDGE which gives a matrix where each gene is assigned 1,0, or -1 depending on whether it's sig downreg, not sig, or sig upreg. 
 * Found function to adjust p-values and actually see said adjusted p-values: [p.adjust](https://support.bioconductor.org/p/74097/#74102). Number of significantly up or down reg genes match the results from decideTestsDGE. 
 * Make a new dataframe with gene names, adjusted p-values, log FC, and a column with -log10(pvalue) * sign(logFC)
+* Figured out how to save a .rnk file: use writetable function and name the output file with .rnk
+* But GSEA gives the error: Parsing trouble java.lang.NumberFormatException for input string "ranks"
+* * The error message mentions a lot about floating decimal... maybe something there?
+
 
