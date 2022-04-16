@@ -45,7 +45,8 @@ I googled pre-ranked GSEA and...
 
 * * Looking at these [EM Tutorials from Bader Lab](https://github.com/BaderLab/EM-tutorials-docker/blob/master/R_scripts/supplemental_protocol2_rnaseq.R), it seems maybe it's important to "unlist" the columns-to-be in the rank file. Update: it worked.
 * The rank file's numbers are much smaller than the numbers in the Mesenchymal Immuno dataset... I wonder why. Could it be that we don't use adjusted p-values? Looking at the EM Tutorials from Bader Lab, it seems that the p-valuues from the exact test function are used non-adjusted. 
-* Running the GSEA starting 22:39.
+* Running the GSEA starting 22:39. 
+* The genes should be sorted in order of decreasing rank since GSEA just walks up and down the list. But the order function is considering 9.64327466553287e-17 greater than 9.43563325147318... how do I fix this?
 
 
 To cite your use of the GSEA software please reference the following:
