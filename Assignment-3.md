@@ -47,3 +47,7 @@ I googled pre-ranked GSEA and...
 * The rank file's numbers are much smaller than the numbers in the Mesenchymal Immuno dataset... I wonder why. Could it be that we don't use adjusted p-values? Looking at the EM Tutorials from Bader Lab, it seems that the p-valuues from the exact test function are used non-adjusted. 
 * Running the GSEA starting 22:39.
 
+
+To cite your use of the GSEA software please reference the following:
+Subramanian, A., Tamayo, P., et al. (2005, PNAS).
+Mootha, V. K., Lindgren, C. M., et al. (2003, Nature Genetics).
