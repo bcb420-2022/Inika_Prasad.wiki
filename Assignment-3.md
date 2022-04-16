@@ -43,4 +43,7 @@ I googled pre-ranked GSEA and...
 * But GSEA gives the error: Parsing trouble java.lang.NumberFormatException for input string "ranks"
 * * The error message mentions a lot about floating decimal... maybe something there?
 
+* * Looking at these [EM Tutorials from Bader Lab](https://github.com/BaderLab/EM-tutorials-docker/blob/master/R_scripts/supplemental_protocol2_rnaseq.R), it seems maybe it's important to "unlist" the columns-to-be in the rank file. Update: it worked.
+* The rank file's numbers are much smaller than the numbers in the Mesenchymal Immuno dataset... I wonder why. Could it be that we don't use adjusted p-values? Looking at the EM Tutorials from Bader Lab, it seems that the p-valuues from the exact test function are used non-adjusted. 
+* Running the GSEA starting 22:39.
 
